@@ -74,7 +74,9 @@ No specific debug tips.
 
 ## __6. See Also__
 
-More information about ST25R300 part driver can be found in the ST25R300 product documentation.
+More information about ST25R300 part driver can be found in the [ST25R500 Part Driver](https://dev.st.com/stm32cube-docs/part-drivers-st25r500/1.0.0/en/index.html)
+
+More information about librfal12 middleware can be found in the [librfal12 Middleware](https://dev.st.com/stm32cube-docs/mw-librfal12/1.0.1/en/index.html)
 
 More information about the STM32 ecosystem can be found in the [STM32 MCU Developer Zone](https://www.st.com/content/st_com/en/stm32-mcu-developer-zone.html).
 

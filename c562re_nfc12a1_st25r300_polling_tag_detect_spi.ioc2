@@ -609,8 +609,8 @@
         "folder": "misc/STMicroelectronics.led_hw-part.2.5.0"
       },
       {
-        "packName": "STMicroelectronics.librfal12.1.0.0",
-        "folder": "misc/STMicroelectronics.librfal12.1.0.0"
+        "packName": "STMicroelectronics.librfal12.1.0.1",
+        "folder": "misc/STMicroelectronics.librfal12.1.0.1"
       },
       {
         "packName": "STMicroelectronics.mcp2562fd_hw-part.2.1.0",
@@ -2345,7 +2345,7 @@ solution:
     - pack: STMicroelectronics::crystal_hw-part@2.2.0
     - pack: STMicroelectronics::esd_hw-part@2.2.0
     - pack: STMicroelectronics::led_hw-part@2.5.0
-    - pack: STMicroelectronics::librfal12@1.0.0
+    - pack: STMicroelectronics::librfal12@1.0.1
     - pack: STMicroelectronics::mcp2562fd_hw-part@2.1.0
     - pack: STMicroelectronics::nucleo-c562re_hw-board@2.1.0
     - pack: STMicroelectronics::st-link_hw-part@2.1.0
@@ -2659,7 +2659,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SingleInstanceSWComponent",
         "id": "c02c460b-574d-4caa-be9a-9f0b0319e51f",
-        "componentDescriptionId": "STMicroelectronics.librfal12.1.0.0$STMicroelectronics::Network:STM32CubeMX2 Config:librfal12@1.0.0#Lib RFAL12 Code Condition",
+        "componentDescriptionId": "STMicroelectronics.librfal12.1.0.1$STMicroelectronics::Network:STM32CubeMX2 Config:librfal12@1.0.1#librfal12 CFG Condition",
         "label": "STM32CubeMX2 Config:librfal12",
         "expanded": true,
         "userAdded": true
@@ -2723,7 +2723,7 @@ solution:
       {
         "$type": "http://st.com/schema/sw-composer#//SWComponent",
         "id": "b8525da2-44b2-45b8-b0e0-ceb90d05f207",
-        "componentDescriptionId": "STMicroelectronics.librfal12.1.0.0$STMicroelectronics::Network:rfal12:Core@1.0.0",
+        "componentDescriptionId": "STMicroelectronics.librfal12.1.0.1$STMicroelectronics::Network:rfal12:Core@1.0.1",
         "label": "rfal12:Core",
         "expanded": true,
         "userAdded": false
@@ -4139,7 +4139,7 @@ solution:
           }
         }
       ],
-      "STMicroelectronics.librfal12.1.0.0$STMicroelectronics::Network:STM32CubeMX2 Config:librfal12@1.0.0#Lib RFAL12 Code Condition": [
+      "STMicroelectronics.librfal12.1.0.1$STMicroelectronics::Network:STM32CubeMX2 Config:librfal12@1.0.1#librfal12 CFG Condition": [
         {
           "index": 13,
           "instanceId": "3205afba-29a0-411b-bf40-7eb4ac4fd3e2",
@@ -4147,8 +4147,7 @@ solution:
           "settings": {
             "parameters": {
               "info": {
-                "label": "MX_ST25R500_1",
-                "NFC12Chips": "ST25R300"
+                "label": "MX_ST25R500_1"
               }
             }
           }
@@ -4616,8 +4615,8 @@ project:
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:SPI@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:System@2.1.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:UART@2.1.0
-    - component: STMicroelectronics::Network:rfal12:Core@1.0.0
-    - component: STMicroelectronics::Network:STM32CubeMX2 Config:librfal12@1.0.0
+    - component: STMicroelectronics::Network:rfal12:Core@1.0.1
+    - component: STMicroelectronics::Network:STM32CubeMX2 Config:librfal12@1.0.1
     - component: STMicroelectronics::Utility:Basic stdio:Core@1.1.0
     - component: STMicroelectronics::Utility:Basic stdio:itf_io&UART@1.1.0
     - component: STMicroelectronics::Utility:STM32CubeMX2 Config:Basic stdio@1.0.0
